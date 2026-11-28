@@ -1437,14 +1437,29 @@ html[dir="rtl"] #typingText {
     .cv-dialog-content { padding: 35px 20px; }
     .cv-dialog h2 { font-size: 24px; }
 }
-/* Coming soon card: mobile */
+/* Projects: mobile */
 @media (max-width: 750px) {
     .project-container {
-        row-gap: 20px; /* tek sütunda kartlar arası boşluk biraz daha rahat olsun */
+        grid-template-columns: minmax(0, 1fr);
+        row-gap: 20px;
+    }
+
+    .project-card {
+        min-width: 0;
+        width: 100%;
+        padding: 22px;
+    }
+
+    .project-card h3,
+    .project-card p {
+        overflow-wrap: anywhere;
     }
 
     .project-card--soon {
-        padding: 22px;
+        grid-column: auto;
+        width: 100%;
+        justify-self: stretch;
+        margin-top: 20px;
     }
 
     .project-card--soon .project-top {
@@ -1461,23 +1476,5 @@ html[dir="rtl"] #typingText {
 
     .project-card--soon .project-link {
         padding-top: 18px;
-    }
-}
-
-@media (max-width: 450px) {
-    .project-card--soon {
-        padding: 18px;
-    }
-
-    .project-card--soon .project-tech li {
-        font-size: 11px;
-        padding: 5px 10px;
-    }
-}
-
-/* Dokunmatik ekranlarda kart, dokunulunca havada asılı kalmasın */
-@media (hover: none) {
-    .project-card--soon:hover {
-        --lift: 0px;
     }
 }
