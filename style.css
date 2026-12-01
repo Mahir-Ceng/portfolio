@@ -1715,3 +1715,156 @@ html[dir="rtl"] .project-tech {
         font-size: 16px;
     }
 }
+/* ================================
+   PROJELER - MOBİL UYUMLULUK
+================================ */
+
+@media (max-width: 750px) {
+
+    .projects-section {
+        padding: 45px 14px !important;
+        overflow: hidden;
+    }
+
+    .projects-section h2 {
+        font-size: 27px;
+        margin-bottom: 25px;
+        text-align: center;
+    }
+
+    .projects-slider {
+        width: 100%;
+        max-width: 100%;
+        gap: 8px;
+        align-items: center;
+        direction: ltr;
+    }
+
+    .projects-window {
+        width: 100%;
+        min-width: 0;
+        max-width: 100%;
+        overflow: hidden;
+        border-radius: 16px;
+    }
+
+    .projects-track {
+        display: flex;
+        width: 100%;
+        align-items: stretch;
+        direction: ltr;
+        transition: transform 0.45s ease;
+    }
+
+    .projects-track .project-card {
+        flex: 0 0 100%;
+        width: 100%;
+        min-width: 100%;
+        max-width: 100%;
+        margin: 0;
+        padding: 22px 18px;
+        box-sizing: border-box;
+        grid-column: auto;
+        justify-self: auto;
+    }
+
+    .project-card h3 {
+        font-size: 20px;
+        line-height: 1.4;
+        overflow-wrap: anywhere;
+    }
+
+    .project-card p {
+        font-size: 14px;
+        line-height: 1.7;
+        overflow-wrap: anywhere;
+    }
+
+    .project-top {
+        gap: 10px;
+        flex-wrap: wrap;
+    }
+
+    .project-tech {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 7px;
+    }
+
+    .project-tech span {
+        font-size: 11px;
+        padding: 5px 9px;
+    }
+
+    .project-arrow {
+        width: 34px;
+        height: 34px;
+        min-width: 34px;
+        flex: 0 0 34px;
+        font-size: 15px;
+    }
+
+    .projects-dots {
+        display: flex;
+        justify-content: center;
+        gap: 9px;
+        margin-top: 20px;
+        direction: ltr;
+    }
+
+    .project-dot {
+        width: 8px;
+        height: 8px;
+    }
+
+    .project-dot.active {
+        width: 20px;
+        border-radius: 10px;
+    }
+
+    html[dir="rtl"] .project-card {
+        direction: rtl;
+        text-align: right;
+    }
+
+    html[dir="rtl"] .project-top {
+        flex-direction: row;
+    }
+
+    html[dir="rtl"] .project-tech {
+        direction: ltr;
+        justify-content: flex-end;
+    }
+}
+
+/* Daha küçük telefonlar */
+@media (max-width: 400px) {
+
+    .projects-section {
+        padding: 35px 10px !important;
+    }
+
+    .projects-slider {
+        gap: 5px;
+    }
+
+    .projects-track .project-card {
+        padding: 18px 14px;
+    }
+
+    .project-card h3 {
+        font-size: 18px;
+    }
+
+    .project-card p {
+        font-size: 13px;
+    }
+
+    .project-arrow {
+        width: 29px;
+        height: 29px;
+        min-width: 29px;
+        flex-basis: 29px;
+        font-size: 13px;
+    }
+}
