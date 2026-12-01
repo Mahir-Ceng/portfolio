@@ -691,6 +691,91 @@ section h2 span {
     }
 }
 
+/* SKILLS SLIDER */
+
+.skills-slider {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    max-width: 650px;
+    margin: 0 auto;
+}
+
+.skills-window {
+    width: 100%;
+    max-width: 380px;
+    overflow: hidden;
+    border-radius: 20px;
+}
+
+.skills-track {
+    display: flex;
+    transition: transform 0.45s ease;
+}
+
+.skills-track .skill-card {
+    flex: 0 0 100%;
+    width: 100%;
+    min-width: 100%;
+    text-align: center;
+}
+
+.skills-arrow {
+    width: 46px;
+    height: 46px;
+    flex-shrink: 0;
+    border: 1px solid var(--border);
+    border-radius: 50%;
+    background: var(--card);
+    color: var(--accent);
+    font-size: 20px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.skills-arrow:hover {
+    background: var(--accent);
+    color: var(--on-accent);
+    transform: scale(1.08);
+}
+
+.skills-dots {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 25px;
+}
+
+.skills-dot {
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background: var(--faint);
+    opacity: 0.4;
+    transition: 0.3s ease;
+}
+
+.skills-dot.active {
+    width: 25px;
+    border-radius: 10px;
+    background: var(--accent);
+    opacity: 1;
+}
+
+@media (max-width: 450px) {
+    .skills-slider {
+        gap: 8px;
+    }
+
+    .skills-arrow {
+        width: 36px;
+        height: 36px;
+        font-size: 16px;
+    }
+}
+
+
 /* ------------------------------
    8. PROJECTS
 --------------------------------*/
@@ -819,23 +904,102 @@ section h2 span {
     50%      { opacity: 0.4; transform: scale(0.8); }
 }
 
-@media (min-width: 751px) {
-    .project-card--soon {
-        grid-column: 1 / -1;
-        width: calc(50% - 15px);
-        justify-self: start;
 
-    }
-    .project-card--soon {
-    margin-top: 20px;
-}
-}
     
     main > section.projects-section {
         border-radius: 16px;
         padding: 60px 20px;
     }
 
+
+/* ================= PROJECTS SLIDER ================= */
+
+.projects-slider {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+.projects-window {
+    width: 100%;
+    max-width: 600px;
+    overflow: hidden;
+    border-radius: 20px;
+}
+
+.projects-track {
+    display: flex;
+    align-items: stretch;
+    transition: transform 0.45s ease;
+}
+
+.projects-track .project-card {
+    flex: 0 0 100%;
+    width: 100%;
+    min-width: 100%;
+    margin: 0;
+    grid-column: auto;
+}
+
+.project-arrow {
+    width: 46px;
+    height: 46px;
+    flex-shrink: 0;
+    border: 1px solid var(--border);
+    border-radius: 50%;
+    background: var(--card);
+    color: var(--accent);
+    font-size: 20px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.project-arrow:hover {
+    background: var(--accent);
+    color: var(--on-accent);
+    transform: scale(1.08);
+}
+
+.projects-dots {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 25px;
+}
+
+.project-dot {
+    width: 9px;
+    height: 9px;
+    padding: 0;
+    border: none;
+    border-radius: 50%;
+    background: var(--faint);
+    opacity: 0.4;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.project-dot.active {
+    width: 25px;
+    border-radius: 10px;
+    background: var(--accent);
+    opacity: 1;
+}
+
+@media (max-width: 450px) {
+    .projects-slider {
+        gap: 8px;
+    }
+
+    .project-arrow {
+        width: 36px;
+        height: 36px;
+        font-size: 16px;
+    }
+}
 
 /* ------------------------------
    9. JOURNEY (TIMELINE)
@@ -1476,5 +1640,78 @@ html[dir="rtl"] #typingText {
 
     .project-card--soon .project-link {
         padding-top: 18px;
+    }
+}
+
+/* =========================================
+   PROJECT SLIDER FIX
+========================================= */
+
+.projects-slider {
+    direction: ltr;
+}
+
+.projects-window {
+    width: 100%;
+    min-width: 0;
+    overflow: hidden;
+}
+
+.projects-track {
+    display: flex;
+    width: 100%;
+    align-items: stretch;
+    transition: transform 0.45s ease;
+    will-change: transform;
+}
+
+.projects-track .project-card {
+    flex: 0 0 100%;
+    width: 100%;
+    min-width: 100%;
+    max-width: 100%;
+    margin: 0;
+    grid-column: auto;
+    justify-self: auto;
+}
+
+/* Keep project content readable in Arabic */
+html[dir="rtl"] .project-card {
+    direction: rtl;
+    text-align: right;
+}
+
+html[dir="rtl"] .project-top {
+    flex-direction: row;
+}
+
+html[dir="rtl"] .project-tech {
+    direction: ltr;
+    justify-content: flex-end;
+}
+
+/* Navigation controls remain correctly aligned */
+.projects-dots {
+    direction: ltr;
+}
+
+@media (max-width: 750px) {
+    .projects-slider {
+        gap: 8px;
+    }
+
+    .projects-window {
+        min-width: 0;
+    }
+
+    .projects-track .project-card {
+        padding: 22px;
+    }
+
+    .project-arrow {
+        width: 36px;
+        height: 36px;
+        flex: 0 0 36px;
+        font-size: 16px;
     }
 }

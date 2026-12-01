@@ -516,3 +516,92 @@
     const year = $("#year");
     if (year) year.textContent = new Date().getFullYear();
 })();
+
+/* SKILLS SLIDER */
+
+const skillsTrack = document.querySelector(".skills-track");
+const skillCards = document.querySelectorAll(".skills-track .skill-card");
+const prevSkill = document.querySelector(".skills-prev");
+const nextSkill = document.querySelector(".skills-next");
+const skillDots = document.querySelectorAll(".skills-dot");
+
+let currentSkill = 0;
+
+function updateSkillsSlider() {
+    if (!skillsTrack || skillCards.length === 0) return;
+
+    skillsTrack.style.transform =
+        `translateX(-${currentSkill * 100}%)`;
+
+    skillCards.forEach((card, index) => {
+        card.classList.toggle("active", index === currentSkill);
+    });
+
+    skillDots.forEach((dot, index) => {
+        dot.classList.toggle("active", index === currentSkill);
+    });
+}
+
+if (prevSkill && nextSkill && skillsTrack) {
+    prevSkill.addEventListener("click", () => {
+        currentSkill =
+            (currentSkill - 1 + skillCards.length) % skillCards.length;
+
+        updateSkillsSlider();
+    });
+
+    nextSkill.addEventListener("click", () => {
+        currentSkill = (currentSkill + 1) % skillCards.length;
+
+        updateSkillsSlider();
+    });
+
+    updateSkillsSlider();
+}
+
+/* ================= PROJECTS SLIDER ================= */
+
+const projectsTrack = document.querySelector(".projects-track");
+const projectCards = document.querySelectorAll(".projects-track .project-card");
+const projectPrev = document.querySelector(".project-prev");
+const projectNext = document.querySelector(".project-next");
+const projectDots = document.querySelectorAll(".project-dot");
+
+let currentProject = 0;
+
+function updateProjectsSlider() {
+    if (!projectsTrack || projectCards.length === 0) return;
+
+    projectsTrack.style.transform =
+        `translateX(-${currentProject * 100}%)`;
+
+    projectDots.forEach((dot, index) => {
+        dot.classList.toggle("active", index === currentProject);
+    });
+}
+
+if (projectsTrack && projectPrev && projectNext) {
+
+    projectPrev.addEventListener("click", () => {
+        currentProject =
+            (currentProject - 1 + projectCards.length) % projectCards.length;
+
+        updateProjectsSlider();
+    });
+
+    projectNext.addEventListener("click", () => {
+        currentProject =
+            (currentProject + 1) % projectCards.length;
+
+        updateProjectsSlider();
+    });
+
+    projectDots.forEach((dot, index) => {
+        dot.addEventListener("click", () => {
+            currentProject = index;
+            updateProjectsSlider();
+        });
+    });
+
+    updateProjectsSlider();
+}

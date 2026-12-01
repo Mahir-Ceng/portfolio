@@ -3,12 +3,15 @@
 
     const translations = {
         en: {
+            novaAiTitle: "NOVA-AI",
+            novaAiDescription: "An AI-powered application developed with React, TypeScript, Python, FastAPI and Ollama.",
             comingSoonTag: "COMING SOON",
-comingSoonStatus: "Uploading soon ⏳",
-novaTitle: "NOVA AI Assistant",
-novaDescription: "A local, offline AI assistant with a holographic interface, voice control and computer automation.",
+            comingSoonStatus: "Uploading soon ⏳",
+            // en bloğunda
+            novaTitle: "NEW PROJECT",
+            novaDescription: "LOADING... This project is currently under development and will be available soon. Stay tuned for updates!",
             cvArabicTitle: "Arabic CV",
-cvArabicDescription: "Download my Arabic resume",
+            cvArabicDescription: "Download my Arabic resume",
             documentTitle: "Mahir-Ceng | Developer Portfolio",
             metaDescription: "Portfolio of Mahir, a Computer Engineering graduate passionate about software development, Python and web projects.",
             ogDescription: "Computer Engineering graduate building creative software projects.",
@@ -124,12 +127,15 @@ cvArabicDescription: "Download my Arabic resume",
         },
 
         tr: {
+            novaAiTitle: "NOVA-AI",
+            novaAiDescription: "React, TypeScript, Python, FastAPI ve Ollama teknolojileriyle geliştirilen yapay zekâ destekli bir uygulama.",
             comingSoonTag: "YAKINDA",
-comingSoonStatus: "Yakında yüklenecek ⏳",
-novaTitle: "NOVA Yapay Zekâ Asistanı",
-novaDescription: "Holografik arayüz, sesli kontrol ve bilgisayar otomasyonu sunan, internetsiz çalışabilen yerel bir yapay zekâ asistanı.",
+            comingSoonStatus: "Yakında yüklenecek ⏳",
+            // tr bloğunda
+            novaTitle: "YENİ PROJE",
+            novaDescription: "YÜKLENİYOR... Bu proje şu anda geliştirilme aşamasında ve yakında yayında olacak. Güncellemeler için takipte kalın!",
             cvArabicTitle: "Arapça CV",
-cvArabicDescription: "Arapça özgeçmişimi indir",
+            cvArabicDescription: "Arapça özgeçmişimi indir",
             documentTitle: "Mahir-Ceng | Yazılım Geliştirici Portfolyosu",
             metaDescription: "Yazılım geliştirme, Python ve web projelerine ilgi duyan Bilgisayar Mühendisliği mezunu Mahir'in portfolyosu.",
             ogDescription: "Yaratıcı yazılım projeleri geliştiren Bilgisayar Mühendisliği mezunu.",
@@ -245,12 +251,15 @@ cvArabicDescription: "Arapça özgeçmişimi indir",
         },
 
         ar: {
+            
+            novaAiTitle: "NOVA-AI",
+            novaAiDescription: "تطبيق مدعوم بالذكاء الاصطناعي تم تطويره باستخدام React وTypeScript وPython وFastAPI وOllama.",
             comingSoonTag: "قريبًا",
-comingSoonStatus: "سيتم الرفع قريبًا ⏳",
-novaTitle: "مساعد NOVA الذكي",
-novaDescription: "مساعد ذكاء اصطناعي محلي يعمل دون إنترنت، بواجهة هولوغرافية وتحكم صوتي وأتمتة للحاسوب.",
+            comingSoonStatus: "سيتم الرفع قريبًا ⏳",// ar bloğunda
+            novaTitle: "مشروع جديد",
+            novaDescription: "جارٍ التحميل... هذا المشروع قيد التطوير حاليًا وسيكون متاحًا قريبًا. ترقّب التحديثات!",
             cvArabicTitle: "السيرة الذاتية العربية",
-cvArabicDescription: "تحميل سيرتي الذاتية باللغة العربية",
+            cvArabicDescription: "تحميل سيرتي الذاتية باللغة العربية",
             documentTitle: "ماهر-جينغ | معرض أعمال مطور برمجيات",
             metaDescription: "معرض أعمال ماهر، خريج هندسة الحاسوب والمهتم بتطوير البرمجيات وبايثون ومشاريع الويب.",
             ogDescription: "خريج هندسة حاسوب يعمل على تطوير مشاريع برمجية مبتكرة.",

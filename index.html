@@ -168,10 +168,16 @@
                     Technologies I'm learning and using to build projects.
                 </p>
             </div>
+            <div class="skills-slider">
 
-            <!-- Adjust each --level value to match your real confidence -->
-            <div class="skills-container">
+    <button class="skills-arrow skills-prev"
+            type="button"
+            aria-label="Previous skill">
+        &#10094;
+    </button>
 
+    <div class="skills-window">
+        <div class="skills-track">
                 <div class="skill-card">
                     <div class="skill-icon">
                         <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="" width="36" height="36" loading="lazy">
@@ -225,22 +231,56 @@
                     <p data-i18n="skillCodeHosting">Code Hosting</p>
                     <div class="skill-bar" style="--level: 35%" role="img" aria-label="GitHub level: 35 percent" data-i18n-aria-label="githubLevel"><span></span></div>
                 </div>
+ </div>
+    </div>
 
+    <button class="skills-arrow skills-next"
+            type="button"
+            aria-label="Next skill">
+        &#10095;
+    </button>
+
+</div>
+
+<div class="skills-dots" aria-label="Skill navigation">
+    <span class="skills-dot active"></span>
+    <span class="skills-dot"></span>
+    <span class="skills-dot"></span>
+    <span class="skills-dot"></span>
+    <span class="skills-dot"></span>
+    <span class="skills-dot"></span>
+</div>
             </div>
 
         </section>
 
-        <!-- ================= PROJECTS ================= -->
-        <section id="projects" class="projects-section">
+       
+<!-- ================= PROJECTS ================= -->
+<section id="projects" class="projects-section">
 
-            <div class="section-head">
-                <p class="section-subtitle" data-i18n="projectsSubtitle">MY RECENT WORK</p>
-                <h2><span data-i18n="projectsHeadingStart">Featured</span> <span data-i18n="projectsHeadingEnd">Projects</span></h2>
-                <p class="section-intro" data-i18n="projectsIntro">Here are some of the projects I've built.</p>
-            </div>
+    <div class="section-head">
+        <p class="section-subtitle" data-i18n="projectsSubtitle">MY RECENT WORK</p>
+        <h2>
+            <span data-i18n="projectsHeadingStart">Featured</span>
+            <span data-i18n="projectsHeadingEnd">Projects</span>
+        </h2>
+        <p class="section-intro" data-i18n="projectsIntro">
+            Here are some of the projects I've built.
+        </p>
+    </div>
 
-            <div class="project-container">
+    <div class="projects-slider">
 
+        <button class="project-arrow project-prev"
+                type="button"
+                aria-label="Previous project">
+            &#10094;
+        </button>
+
+        <div class="projects-window">
+            <div class="projects-track">
+
+                <!-- PROJECT 01 -->
                 <article class="project-card">
                     <div class="project-top">
                         <span class="project-tag">PYTHON</span>
@@ -254,20 +294,27 @@
                         mathematical operations and calculation history.
                     </p>
 
-                    <ul class="project-tech" aria-label="Technologies used" data-i18n-aria-label="technologiesUsed">
+                    <ul class="project-tech"
+                        aria-label="Technologies used"
+                        data-i18n-aria-label="technologiesUsed">
                         <li>Python</li>
                         <li>Git</li>
                     </ul>
 
                     <a href="https://github.com/Mahir-Ceng/professional-calculator"
-                       target="_blank" rel="noopener noreferrer" class="project-link">
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="project-link">
                         <span data-i18n="viewOnGitHub">View on GitHub →</span>
                     </a>
                 </article>
 
+                <!-- PROJECT 02 -->
                 <article class="project-card">
                     <div class="project-top">
-                        <span class="project-tag" data-i18n="webDevelopmentTag">WEB DEVELOPMENT</span>
+                        <span class="project-tag" data-i18n="webDevelopmentTag">
+                            WEB DEVELOPMENT
+                        </span>
                         <span class="project-number">02</span>
                     </div>
 
@@ -278,32 +325,38 @@
                         HTML, CSS and JavaScript.
                     </p>
 
-                    <ul class="project-tech" aria-label="Technologies used" data-i18n-aria-label="technologiesUsed">
+                    <ul class="project-tech"
+                        aria-label="Technologies used"
+                        data-i18n-aria-label="technologiesUsed">
                         <li>HTML</li>
                         <li>CSS</li>
                         <li>JavaScript</li>
                     </ul>
 
                     <a href="https://github.com/Mahir-Ceng/portfolio"
-                       target="_blank" rel="noopener noreferrer" class="project-link">
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="project-link">
                         <span data-i18n="viewOnGitHub">View on GitHub →</span>
                     </a>
                 </article>
-            </div>
-            <article class="project-card project-card--soon">
+                 <!-- PROJECT 03 -->
+                <article class="project-card">
     <div class="project-top">
-        <span class="project-tag project-tag--soon" data-i18n="comingSoonTag">COMING SOON</span>
+        <span class="project-tag">AI DEVELOPMENT</span>
         <span class="project-number">03</span>
     </div>
 
-    <h3 data-i18n="novaTitle">NOVA AI Assistant</h3>
+    <h3 data-i18n="novaAiTitle">NOVA-AI</h3>
 
-    <p data-i18n="novaDescription">
-        A local, offline AI assistant with a holographic interface,
-        voice control and computer automation.
+    <p data-i18n="novaAiDescription">
+        An AI-powered application developed with modern
+        frontend and backend technologies.
     </p>
 
-    <ul class="project-tech" aria-label="Technologies used" data-i18n-aria-label="technologiesUsed">
+    <ul class="project-tech"
+        aria-label="Technologies used"
+        data-i18n-aria-label="technologiesUsed">
         <li>React</li>
         <li>TypeScript</li>
         <li>Python</li>
@@ -311,11 +364,61 @@
         <li>Ollama</li>
     </ul>
 
-    <span class="project-link project-link--disabled" aria-disabled="true">
-        <span data-i18n="comingSoonStatus">Uploading soon ⏳</span>
-    </span>
+    <a href="https://github.com/Mahir-Ceng/nova-ai.git"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="project-link">
+                        <span data-i18n="viewOnGitHub">View on GitHub →</span>
+                    </a>
 </article>
-        </section>
+
+                <!-- PROJECT 04 -->
+                <article class="project-card project-card--soon">
+                    <div class="project-top">
+                        <span class="project-tag project-tag--soon"
+                              data-i18n="comingSoonTag">COMING SOON</span>
+                        <span class="project-number">04</span>
+                    </div>
+
+                    <h3 data-i18n="novaTitle">NEW PROJECT</h3>
+
+                    <p data-i18n="novaDescription">
+                        This project is currently under development.
+                    </p>
+
+                    <ul class="project-tech"
+                        aria-label="Technologies used"
+                        data-i18n-aria-label="technologiesUsed">
+                    </ul>
+
+                    <span class="project-link project-link--disabled"
+                          aria-disabled="true">
+                        <span data-i18n="comingSoonStatus">
+                            Uploading soon ⏳
+                        </span>
+                    </span>
+                </article>
+
+            </div>
+        </div>
+
+        <button class="project-arrow project-next"
+                type="button"
+                aria-label="Next project">
+            &#10095;
+        </button>
+
+    </div>
+
+    <div class="projects-dots" aria-label="Project navigation">
+        <button class="project-dot active" type="button" aria-label="Project 1"></button>
+        <button class="project-dot" type="button" aria-label="Project 2"></button>
+        <button class="project-dot" type="button" aria-label="Project 3"></button>
+        <button class="project-dot" type="button" aria-label="Project 4"></button>
+    </div>
+
+</section>
+
 
         <!-- ================= JOURNEY ================= -->
         <section id="journey" class="journey-section">
